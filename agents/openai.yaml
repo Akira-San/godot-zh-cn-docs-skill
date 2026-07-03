@@ -1,0 +1,7 @@
+interface:
+  display_name: "更新 Godot 中文离线文档"
+  short_description: "自动构建最新版中文优先 Godot HTML 与完整类参考"
+  default_prompt: "使用 $update-godot-zh-cn-offline-docs 构建最新版 Godot 中文离线文档。"
+
+policy:
+  allow_implicit_invocation: true
